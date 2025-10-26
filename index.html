@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Magic Eight Ball</title>
+  <style>
+    body {
+        background-color: purple
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    #result {
+      font-size: 1.5em;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Magic Eight Ball</h1>
+ <button onclick="
+    let messages = [
+      'Have courage!',
+      'Try again tomorrow.',
+      'Big win coming your way!',
+      'Watch out for surprises.',
+      'The universe is conspiring your favor!',
+      'Keep going — don\'t look back!',
+      'Don\'t dream it. Be it.',
+      'Outlook is murky.'
+
+
+    ];
+    let index = Math.floor(Math.random() * messages.length);
+    document.getElementById('result').innerHTML = messages[index];
+  ">Roll Dice</button>
+
+  <div id="result">Your message will appear here.</div>
+  </script>
+
+</body>
+</html>
